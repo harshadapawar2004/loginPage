@@ -1,0 +1,110 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+.maincontainer{
+  width:100vw ;
+  height: 100vh;
+  background-image: url(assets/ms\ background.svg);
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI';
+}
+
+.logincard{
+  width: 400px;
+  height:400px ;
+  background-color: #292929;
+  border-radius: 8px;
+ padding: 30px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0px;
+  margin-bottom: 20px;
+}
+
+#logo{
+  width: 30px;
+  height: 30px;
+}
+
+#heading{
+  font-size: 22px;
+  font-weight:bold;
+  color: #ffffff;
+}
+
+.lines{
+  font-size: 20px;
+  color: #d5d0d0;
+  text-align: center;
+}
+
+.lines p{
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.username{
+  width: 80%;
+  margin: auto;
+  margin-top: 8%;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap:10px;
+  color: #ffffff;
+}
+
+input{
+  width: 100%;
+  padding: 12px 5px 10px 12px;
+ border: 0.5px solid white;
+ border-radius: 5px;
+ background-color:transparent;
+}
+a{
+  color: #6495c8;
+}
+
+button{
+  width: 95%;
+  height: 10%;
+  margin: auto;
+  margin-top: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(62, 130, 233);
+ color: white;
+  border: none;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+button:hover{
+  background-color: rgb(62, 130, 233,0.8);
+  cursor: pointer;
+  transform: scale(1.1);
+}
+.lastinfo{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  color: #ffffff;
+}
+
+
+
+
+
